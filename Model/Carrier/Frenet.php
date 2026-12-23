@@ -326,7 +326,9 @@ class Frenet extends AbstractCarrierOnline implements CarrierInterface
             $status->setCarrierTitle($this->getConfigData('title'));
             $status->setTracking($trackingNumber);
             $status->setPopup(1);
-            $status->setTrackSummary($this->prepareTrackingInformation($status, $trackingNumber, $serviceCode));
+            if ($serviceCode) {
+                $status->setTrackSummary($this->prepareTrackingInformation($status, $trackingNumber, $serviceCode));
+            }
             $result->append($status);
         }
         $this->result = $result;

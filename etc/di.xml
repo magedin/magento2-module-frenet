@@ -11,8 +11,6 @@
   -->
 
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
-
-
     <preference for="MagedIn\Frenet\Model\ApiServiceInterface" type="MagedIn\Frenet\Model\ApiService"/>
     <preference for="MagedIn\Frenet\Model\CalculatorInterface" type="MagedIn\Frenet\Model\Calculator"/>
     <preference for="MagedIn\Frenet\Model\WeightConverterInterface" type="MagedIn\Frenet\Model\WeightConverter"/>
