@@ -12,7 +12,6 @@
 
 namespace MagedIn\Frenet\Model\Catalog\Product\View;
 
-use MagedIn\Frenet\Api\Data\ProductQuoteOptionsInterface;
 use MagedIn\Frenet\Model\Catalog\Product\DimensionsExtractorInterface;
 use Magento\Catalog\Api\Data\ProductInterface;
 use Magento\Framework\DataObject;

@@ -12,7 +12,6 @@
 
 namespace MagedIn\Frenet\Api;
 
-use MagedIn\Frenet\Api\Data\ProductQuoteOptionsInterface;
 
 interface QuoteProductInterface
 {
